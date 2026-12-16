@@ -4,11 +4,13 @@ import argparse
 from io import BytesIO
 import json
 from pathlib import Path
+from string import ascii_uppercase, digits
 import unittest
 
 from fontTools.pens.boundsPen import BoundsPen
 from fontTools.pens.recordingPen import RecordingPen
 from fontTools.ttLib import TTFont
+from PIL import Image
 import uharfbuzz as hb
 
 from build_font import ROOT, SOURCE, STEM
@@ -30,6 +32,24 @@ def shape(font, sfnt, text, features=None):
 
 
 class FontChecks(unittest.TestCase):
+    def test_artwork_inventory(self):
+        references = ROOT / "references"
+        groups = json.loads((references / "coverage.json").read_text())
+        for group, expected in (("uppercase", ascii_uppercase), ("numerals", digits)):
+            self.assertEqual({study["glyph"] for study in groups[group]["studies"]}, set(expected))
+        listed = set()
+        for group in groups.values():
+            for study in group["studies"]:
+                path = references / study["file"]
+                with self.subTest(study=study["file"]), Image.open(path) as image:
+                    self.assertNotIn(path, listed)
+                    listed.add(path)
+                    self.assertIn(study["artwork"], {"exploratory", "approved", "rejected"})
+                    self.assertEqual(image.format, "PNG")
+                    self.assertGreaterEqual(min(image.size), 800)
+                    image.verify()
+        self.assertEqual(listed, set((references / "candidates").glob("*/*.png")))
+
     def test_inventory_references_and_outlines(self):
         from ufoLib2 import Font
 

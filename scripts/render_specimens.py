@@ -2,6 +2,7 @@
 
 import argparse
 from io import BytesIO
+import json
 from pathlib import Path
 
 from fontTools.ttLib import TTFont
@@ -75,24 +76,51 @@ def type_specimen(output):
     canvas.save(output / "specimen.png")
 
 
-def comparison_sheet(output):
-    candidates = sorted((ROOT / "references" / "candidates").glob("*.png"))
-    if not candidates:
+def artwork_grid(output, title, studies):
+    if not studies:
         return
     columns, tile_width, tile_height = 6, 220, 261
-    rows = (len(candidates) + columns - 1) // columns
+    rows = (len(studies) + columns - 1) // columns
     canvas = Image.new("RGB", (columns * tile_width, 66 + rows * tile_height), PAPER)
     draw = ImageDraw.Draw(canvas)
-    draw.text((14, 12), "Tailless Display · lowercase artwork for review", fill=INK, font=ImageFont.load_default(size=27))
-    for index, path in enumerate(candidates):
+    draw.text((14, 12), title, fill=INK, font=ImageFont.load_default(size=27))
+    label_font = ImageFont.load_default(size=20)
+    for index, (path, label) in enumerate(studies):
         x = (index % columns) * tile_width
         y = (index // columns) * tile_height + 60
         with Image.open(path) as source:
             thumbnail = source.convert("RGB")
             thumbnail.thumbnail((tile_width - 12, tile_height - 35), Image.Resampling.LANCZOS)
             canvas.paste(thumbnail, (x + (tile_width - thumbnail.width) // 2, y))
-        draw.text((x + 14, y + tile_height - 31), path.stem, fill=INK, font=ImageFont.load_default(size=20))
-    canvas.save(output / "artwork-review.png")
+        draw.text((x + 14, y + tile_height - 31), label, fill=INK, font=label_font)
+    canvas.save(output)
+
+
+def artwork_specimens(output):
+    references = ROOT / "references"
+    glyphs = json.loads((ROOT / "glyphs.json").read_text())["glyphs"]
+    wordmark_crops = {
+        "e": "e-logo-crop.png",
+        "l": "l-logo-crop.png",
+        "s": "s-lower.png",
+        "t": "t-logo-crop.png",
+    }
+    alphabet = [
+        (references / "originals" / wordmark_crops[glyph], glyph)
+        if glyph in wordmark_crops else (ROOT / glyphs[glyph]["references"][0], glyph)
+        for glyph in "abcdefghijklmnopqrstuvwxyz"
+    ]
+    artwork_grid(output / "artwork-lowercase.png", "Tailless Display · lowercase a to z", alphabet)
+
+    lowercase = sorted((references / "candidates").glob("*.png"))
+    artwork_grid(output / "artwork-review.png", "Tailless Display · lowercase artwork for review",
+                 [(path, path.stem) for path in lowercase])
+    groups = json.loads((references / "coverage.json").read_text())
+    for slug, group in groups.items():
+        artwork_grid(
+            output / f"artwork-{slug}.png", f"Tailless Display · {group['title']}",
+            [(references / item["file"], item["label"]) for item in group["studies"]],
+        )
 
 
 if __name__ == "__main__":
@@ -100,4 +128,4 @@ if __name__ == "__main__":
     parser.add_argument("--output", type=Path, default=ROOT / "dist")
     output = parser.parse_args().output
     type_specimen(output)
-    comparison_sheet(output)
+    artwork_specimens(output)

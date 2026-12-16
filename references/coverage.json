@@ -1,0 +1,1552 @@
+{
+  "uppercase": {
+    "title": "uppercase A to Z",
+    "prompt": "Use case: logo-brand. Produce ONE high-resolution Tailless Display glyph study. Image 1 is the canonical Tailless wordmark and the authoritative reference for the compact, visibly stout proportions, thick substantial strokes and contrast of crisp structural corners and gently sculpted joins. Image 2 is a standalone b study for the overall presentation. Center one clearly readable warm ivory silhouette, flat cream #fff0d5 on a uniform deep indigo #1b0846 square. Keep the whole glyph, including any accent or descender, comfortably within the image. Match the reference's hefty weight and large counters. Use square right-angle structural ends, eased rectangular slab feet where warranted, occasional rounded terminal forms, and an occasional small tapered incision only on a curved terminal join. Use clean smooth curves, solid two-color flat fills, and no gradients, shadows, effects, text labels, guides, extra glyphs, border or gecko.",
+    "generator": "Built-in ImageGen",
+    "studies": [
+      {
+        "glyph": "A",
+        "unicode": "U+0041",
+        "label": "A",
+        "file": "candidates/uppercase/A.png",
+        "artwork": "exploratory",
+        "direction": "Broad stance, sharp triangular join, large open triangular counter, blocky crossbar and lightly eased square slab feet."
+      },
+      {
+        "glyph": "B",
+        "unicode": "U+0042",
+        "label": "B",
+        "file": "candidates/uppercase/B.png",
+        "artwork": "exploratory",
+        "direction": "Heavy upright with flat crown, two open counters and broad rounded bowls. Base bowl has slightly more mass."
+      },
+      {
+        "glyph": "C",
+        "unicode": "U+0043",
+        "label": "C",
+        "file": "candidates/uppercase/C.png",
+        "artwork": "exploratory",
+        "direction": "Broad circular gesture and very clear opening. Two full rounded tips, at most one subtle tapered terminal cut."
+      },
+      {
+        "glyph": "D",
+        "unicode": "U+0044",
+        "label": "D",
+        "file": "candidates/uppercase/D.png",
+        "artwork": "exploratory",
+        "direction": "Crisp vertical stem and a broad near-circular bowl, with a generous D-shaped counter and little corner softening on the stem."
+      },
+      {
+        "glyph": "E",
+        "unicode": "U+0045",
+        "label": "E",
+        "file": "candidates/uppercase/E.png",
+        "artwork": "exploratory",
+        "direction": "Sharp rectangular horizontal arms with a generously open center. Lower arm slightly longer than upper, flat right-angle end caps."
+      },
+      {
+        "glyph": "F",
+        "unicode": "U+0046",
+        "label": "F",
+        "file": "candidates/uppercase/F.png",
+        "artwork": "exploratory",
+        "direction": "Heavy crisp stem, rectilinear top and middle crossbars, and a squat squared slab foot reminiscent of the lowercase i."
+      },
+      {
+        "glyph": "G",
+        "unicode": "U+0047",
+        "label": "G",
+        "file": "candidates/uppercase/G.png",
+        "artwork": "exploratory",
+        "direction": "A broad round C-like main shape with a clear opening and a squared horizontal G bar. Keep the aperture legible."
+      },
+      {
+        "glyph": "H",
+        "unicode": "U+0048",
+        "label": "H",
+        "file": "candidates/uppercase/H.png",
+        "artwork": "exploratory",
+        "direction": "Broad strong uprights, crisp flat crowns and softened square feet, straight broad crossbar and very open rectangular counter spaces."
+      },
+      {
+        "glyph": "I",
+        "unicode": "U+0049",
+        "label": "I",
+        "file": "candidates/uppercase/I.png",
+        "artwork": "exploratory",
+        "direction": "A sturdy vertical capital I with clearly present horizontal slabs at cap and baseline, slightly eased outside corners. Distinct from lowercase l."
+      },
+      {
+        "glyph": "J",
+        "unicode": "U+004A",
+        "label": "J",
+        "file": "candidates/uppercase/J.png",
+        "artwork": "exploratory",
+        "direction": "A crisp broad cap bar, chunky stem and open rounded bottom hook with a slightly tapered terminal, visually distinct from I."
+      },
+      {
+        "glyph": "K",
+        "unicode": "U+004B",
+        "label": "K",
+        "file": "candidates/uppercase/K.png",
+        "artwork": "exploratory",
+        "direction": "Flat stem crown and softened structural foot. Strong angular arms with a subtly rounder lower right end. Keep the crotch open."
+      },
+      {
+        "glyph": "L",
+        "unicode": "U+004C",
+        "label": "L",
+        "file": "candidates/uppercase/L.png",
+        "artwork": "exploratory",
+        "direction": "Crisp heavy vertical stem with a clear long horizontal base at a right angle. The foot can be softly squared, but the shape should read as uppercase L immediately."
+      },
+      {
+        "glyph": "M",
+        "unicode": "U+004D",
+        "label": "M",
+        "file": "candidates/uppercase/M.png",
+        "artwork": "exploratory",
+        "direction": "Very broad capital M. Stout uprights and crisp inside diagonals with space above the central vertex. Square crowns, restrained slab feet."
+      },
+      {
+        "glyph": "N",
+        "unicode": "U+004E",
+        "label": "N",
+        "file": "candidates/uppercase/N.png",
+        "artwork": "exploratory",
+        "direction": "Broad capital N with stout uprights, one clean diagonal, large triangular negative spaces, and structural square ends."
+      },
+      {
+        "glyph": "O",
+        "unicode": "U+004F",
+        "label": "O",
+        "file": "candidates/uppercase/O.png",
+        "artwork": "exploratory",
+        "direction": "A nearly geometric circular outer silhouette and a broad balanced counter. Thick weight and small optical correction. Distinct from tall zero."
+      },
+      {
+        "glyph": "P",
+        "unicode": "U+0050",
+        "label": "P",
+        "file": "candidates/uppercase/P.png",
+        "artwork": "exploratory",
+        "direction": "Crisp stem and a generous top bowl with open counter, and a softened slab foot. Keep the head weight comparable to B.",
+        "reviewNote": "First pass is closer to a lowercase p. Compare P-v2."
+      },
+      {
+        "glyph": "P",
+        "unicode": "U+0050",
+        "label": "P-v2",
+        "file": "candidates/uppercase/P-v2.png",
+        "artwork": "exploratory",
+        "direction": "Use the straight structural skeleton and scale of the two uppercase references. Draw exactly one CAPITAL P, U+0050, not a lowercase p. The full upper bowl's flat top starts at the outer left edge of the stem, flush with it at cap height. Its inside joins the heavy vertical spine around MID-HEIGHT (around half the height). The lower half of the letter is the bare upright left stem ending in a compact, softened squared slab foot at the baseline. The upper bowl extends across the whole width of the upper half and has a broad open D-shaped counter. The exterior left edge is a continuous straight vertical. No notch or spur at the top-left join and no part lies below the uppercase baseline.",
+        "reviewNote": "Clearer capital construction with a straight cap and an exposed lower stem."
+      },
+      {
+        "glyph": "Q",
+        "unicode": "U+0051",
+        "label": "Q",
+        "file": "candidates/uppercase/Q.png",
+        "artwork": "exploratory",
+        "direction": "Circular O family with a short clear diagonal tail that emerges at lower right and extends slightly below the baseline. Keep the inside counter open."
+      },
+      {
+        "glyph": "R",
+        "unicode": "U+0052",
+        "label": "R",
+        "file": "candidates/uppercase/R.png",
+        "artwork": "exploratory",
+        "direction": "P-like wide bowl and a firm diagonal leg with a substantial softened end. Keep the joint clear and the proportions broad."
+      },
+      {
+        "glyph": "S",
+        "unicode": "U+0053",
+        "label": "S",
+        "file": "candidates/uppercase/S.png",
+        "artwork": "exploratory",
+        "direction": "A broad capital S with a full lower bowl, a strong spine, contrasting openings, and restrained rounded terminals. Keep it uppercase in proportion."
+      },
+      {
+        "glyph": "T",
+        "unicode": "U+0054",
+        "label": "T",
+        "file": "candidates/uppercase/T.png",
+        "artwork": "exploratory",
+        "direction": "Large flat right-angle crossbar and a heavy centered stem with a squared or softly squared foot. Keep the silhouette unmistakably uppercase."
+      },
+      {
+        "glyph": "U",
+        "unicode": "U+0055",
+        "label": "U",
+        "file": "candidates/uppercase/U.png",
+        "artwork": "exploratory",
+        "direction": "Wide open top, crisp flat crowns and upright sides leading into a clean generously rounded base with large counter."
+      },
+      {
+        "glyph": "V",
+        "unicode": "U+0056",
+        "label": "V",
+        "file": "candidates/uppercase/V.png",
+        "artwork": "exploratory",
+        "direction": "Broad open upper stance, heavy straight diagonals, crisp tops, and a solid gently eased vertex. More architectural than the lowercase v."
+      },
+      {
+        "glyph": "W",
+        "unicode": "U+0057",
+        "label": "W",
+        "file": "candidates/uppercase/W.png",
+        "artwork": "exploratory",
+        "direction": "Wide uppercase W, two clean low vertices and large internal spaces. Heavy diagonals with crisp top edges."
+      },
+      {
+        "glyph": "X",
+        "unicode": "U+0058",
+        "label": "X",
+        "file": "candidates/uppercase/X.png",
+        "artwork": "exploratory",
+        "direction": "Broad capital X with a balanced crossover and generous diagonal negative spaces, squared end caps."
+      },
+      {
+        "glyph": "Y",
+        "unicode": "U+0059",
+        "label": "Y",
+        "file": "candidates/uppercase/Y.png",
+        "artwork": "exploratory",
+        "direction": "Broad fork and a substantial centered stem, square end caps and open space in the fork."
+      },
+      {
+        "glyph": "Z",
+        "unicode": "U+005A",
+        "label": "Z",
+        "file": "candidates/uppercase/Z.png",
+        "artwork": "exploratory",
+        "direction": "Crisp heavy top and base bars, substantial connecting diagonal, strong broad proportion and carefully squared corners."
+      }
+    ]
+  },
+  "numerals": {
+    "title": "numerals 0 to 9",
+    "prompt": "Use case: logo-brand. Produce ONE high-resolution Tailless Display glyph study. Image 1 is the canonical Tailless wordmark and the authoritative reference for the compact, visibly stout proportions, thick substantial strokes and contrast of crisp structural corners and gently sculpted joins. Image 2 is a standalone b study for the overall presentation. Center one clearly readable warm ivory silhouette, flat cream #fff0d5 on a uniform deep indigo #1b0846 square. Keep the whole glyph, including any accent or descender, comfortably within the image. Match the reference's hefty weight and large counters. Use square right-angle structural ends, eased rectangular slab feet where warranted, occasional rounded terminal forms, and an occasional small tapered incision only on a curved terminal join. Use clean smooth curves, solid two-color flat fills, and no gradients, shadows, effects, text labels, guides, extra glyphs, border or gecko.",
+    "generator": "Built-in ImageGen",
+    "studies": [
+      {
+        "glyph": "0",
+        "unicode": "U+0030",
+        "label": "0",
+        "file": "candidates/numerals/0.png",
+        "artwork": "exploratory",
+        "direction": "A heavy upright oval zero, a little more condensed and taller than capital O, with a generous oval counter. No slash or decoration."
+      },
+      {
+        "glyph": "1",
+        "unicode": "U+0031",
+        "label": "1",
+        "file": "candidates/numerals/1.png",
+        "artwork": "exploratory",
+        "direction": "A thick upright stem, crisp short angled upper flag and clear wide low slab base. Distinct from capital I."
+      },
+      {
+        "glyph": "2",
+        "unicode": "U+0032",
+        "label": "2",
+        "file": "candidates/numerals/2.png",
+        "artwork": "exploratory",
+        "direction": "Broad rounded crown opening to the right and a clear diagonal flowing into a solid flat horizontal foot."
+      },
+      {
+        "glyph": "3",
+        "unicode": "U+0033",
+        "label": "3",
+        "file": "candidates/numerals/3.png",
+        "artwork": "exploratory",
+        "direction": "Generous upper and lower bowls with strong openings toward the left. Fuller lower bowl. Subtle rounded terminals."
+      },
+      {
+        "glyph": "4",
+        "unicode": "U+0034",
+        "label": "4",
+        "file": "candidates/numerals/4.png",
+        "artwork": "exploratory",
+        "direction": "Open-top four with a crisp diagonal, upright stem and square horizontal crossing bar. Large triangular negative space."
+      },
+      {
+        "glyph": "4",
+        "unicode": "U+0034",
+        "label": "4-open",
+        "file": "candidates/numerals/4-open.png",
+        "artwork": "exploratory",
+        "direction": "One heavyweight lining OPEN-TOP number 4. Use the established palette and thick, compact number outline of the reference. The left diagonal reaches up and right but its upper endpoint stops to the left of the independent upright, leaving a wide visible gap at the TOP of the 4. The shapes connect at the crisp horizontal crossbar in the lower half. A squared, gently softened foot sits at the baseline on the right upright. No other marks or glyphs."
+      },
+      {
+        "glyph": "5",
+        "unicode": "U+0035",
+        "label": "5",
+        "file": "candidates/numerals/5.png",
+        "artwork": "exploratory",
+        "direction": "Flat rectangular top, squared upper stem, full rounded lower bowl, and restrained round lower left terminal."
+      },
+      {
+        "glyph": "6",
+        "unicode": "U+0036",
+        "label": "6",
+        "file": "candidates/numerals/6.png",
+        "artwork": "exploratory",
+        "direction": "Broad rounded bottom bowl with a generous circular counter and a clear upper curved arm. Keep upper aperture open."
+      },
+      {
+        "glyph": "7",
+        "unicode": "U+0037",
+        "label": "7",
+        "file": "candidates/numerals/7.png",
+        "artwork": "exploratory",
+        "direction": "Strong crisp broad top bar and thick straight diagonal. Cleanly squared ends and no middle slash."
+      },
+      {
+        "glyph": "8",
+        "unicode": "U+0038",
+        "label": "8",
+        "file": "candidates/numerals/8.png",
+        "artwork": "exploratory",
+        "direction": "Two generous counters with a smaller top bowl and stout round lower bowl. Distinct waist with no ill-defined joins."
+      },
+      {
+        "glyph": "9",
+        "unicode": "U+0039",
+        "label": "9",
+        "file": "candidates/numerals/9.png",
+        "artwork": "exploratory",
+        "direction": "Large top bowl with a clear counter, a curved downstroke and a gently tapered terminal."
+      }
+    ]
+  },
+  "latin": {
+    "title": "Western European accents and letters",
+    "prompt": "Tailless Display glyph development. Image 1 is the canonical Tailless wordmark, the construction reference for broad compact proportions, very heavy stems and counter balance, crisp right-angle tops and occasionally sculpted terminal joins. Image 2 shows either a matching base glyph or the overall cream-on-indigo standalone study treatment. Draw exactly one glyph as a centered, very large warm cream silhouette on a flat deep indigo square. Keep all edges, descenders and accents within generous margins. Flat fills, clean smooth curves and sharp intentional corners. No gradients, lighting, texture, text labels, decorations, borders or other letters.",
+    "generator": "Built-in ImageGen",
+    "studies": [
+      {
+        "glyph": "À",
+        "unicode": "U+00C0",
+        "label": "À · U+00C0",
+        "file": "candidates/latin/u00c0.png",
+        "artwork": "exploratory",
+        "direction": "Uppercase A with a grave slanting down to the right. Keep the same base glyph shape as the isolated cap study if provided."
+      },
+      {
+        "glyph": "Á",
+        "unicode": "U+00C1",
+        "label": "Á · U+00C1",
+        "file": "candidates/latin/u00c1.png",
+        "artwork": "exploratory",
+        "direction": "capital A plus acute above its apex"
+      },
+      {
+        "glyph": "Â",
+        "unicode": "U+00C2",
+        "label": "Â · U+00C2",
+        "file": "candidates/latin/u00c2.png",
+        "artwork": "exploratory",
+        "direction": "Uppercase A with a upward-pointing circumflex. Keep the same base glyph shape as the isolated cap study if provided."
+      },
+      {
+        "glyph": "Ã",
+        "unicode": "U+00C3",
+        "label": "Ã · U+00C3",
+        "file": "candidates/latin/u00c3.png",
+        "artwork": "exploratory",
+        "direction": "Uppercase A with a short clear tilde. Keep the same base glyph shape as the isolated cap study if provided."
+      },
+      {
+        "glyph": "Ä",
+        "unicode": "U+00C4",
+        "label": "Ä · U+00C4",
+        "file": "candidates/latin/u00c4.png",
+        "artwork": "exploratory",
+        "direction": "Uppercase A with a two round and distinctly separated dots. Keep the same base glyph shape as the isolated cap study if provided."
+      },
+      {
+        "glyph": "Å",
+        "unicode": "U+00C5",
+        "label": "Å · U+00C5",
+        "file": "candidates/latin/u00c5.png",
+        "artwork": "exploratory",
+        "direction": "Uppercase A with a small ring with a visible counter. Keep the same base glyph shape as the isolated cap study if provided."
+      },
+      {
+        "glyph": "Æ",
+        "unicode": "U+00C6",
+        "label": "Æ · U+00C6",
+        "file": "candidates/latin/u00c6.png",
+        "artwork": "exploratory",
+        "direction": "Uppercase AE joined as one glyph with a large counter and a broad, crisp E arm arrangement."
+      },
+      {
+        "glyph": "Ç",
+        "unicode": "U+00C7",
+        "label": "Ç · U+00C7",
+        "file": "candidates/latin/u00c7.png",
+        "artwork": "exploratory",
+        "direction": "capital C plus a small hooked cedilla below"
+      },
+      {
+        "glyph": "È",
+        "unicode": "U+00C8",
+        "label": "È · U+00C8",
+        "file": "candidates/latin/u00c8.png",
+        "artwork": "exploratory",
+        "direction": "Uppercase E with a grave slanting down to the right. Keep the same base glyph shape as the isolated cap study if provided."
+      },
+      {
+        "glyph": "É",
+        "unicode": "U+00C9",
+        "label": "É · U+00C9",
+        "file": "candidates/latin/u00c9.png",
+        "artwork": "exploratory",
+        "direction": "capital E plus acute"
+      },
+      {
+        "glyph": "Ê",
+        "unicode": "U+00CA",
+        "label": "Ê · U+00CA",
+        "file": "candidates/latin/u00ca.png",
+        "artwork": "exploratory",
+        "direction": "Uppercase E with a upward-pointing circumflex. Keep the same base glyph shape as the isolated cap study if provided."
+      },
+      {
+        "glyph": "Ë",
+        "unicode": "U+00CB",
+        "label": "Ë · U+00CB",
+        "file": "candidates/latin/u00cb.png",
+        "artwork": "exploratory",
+        "direction": "Uppercase E with a two round and distinctly separated dots. Keep the same base glyph shape as the isolated cap study if provided."
+      },
+      {
+        "glyph": "Ì",
+        "unicode": "U+00CC",
+        "label": "Ì · U+00CC",
+        "file": "candidates/latin/u00cc.png",
+        "artwork": "exploratory",
+        "direction": "Uppercase I with a grave slanting down to the right. Keep the same base glyph shape as the isolated cap study if provided."
+      },
+      {
+        "glyph": "Í",
+        "unicode": "U+00CD",
+        "label": "Í · U+00CD",
+        "file": "candidates/latin/u00cd.png",
+        "artwork": "exploratory",
+        "direction": "Uppercase I with a acute rising to the right. Keep the same base glyph shape as the isolated cap study if provided."
+      },
+      {
+        "glyph": "Î",
+        "unicode": "U+00CE",
+        "label": "Î · U+00CE",
+        "file": "candidates/latin/u00ce.png",
+        "artwork": "exploratory",
+        "direction": "Uppercase I with a upward-pointing circumflex. Keep the same base glyph shape as the isolated cap study if provided."
+      },
+      {
+        "glyph": "Ï",
+        "unicode": "U+00CF",
+        "label": "Ï · U+00CF",
+        "file": "candidates/latin/u00cf.png",
+        "artwork": "exploratory",
+        "direction": "Uppercase I with a two round and distinctly separated dots. Keep the same base glyph shape as the isolated cap study if provided."
+      },
+      {
+        "glyph": "Ð",
+        "unicode": "U+00D0",
+        "label": "Ð · U+00D0",
+        "file": "candidates/latin/u00d0.png",
+        "artwork": "exploratory",
+        "direction": "Uppercase D with a crisp short horizontal bar across its left stem."
+      },
+      {
+        "glyph": "Ñ",
+        "unicode": "U+00D1",
+        "label": "Ñ · U+00D1",
+        "file": "candidates/latin/u00d1.png",
+        "artwork": "exploratory",
+        "direction": "capital N plus a short tilde"
+      },
+      {
+        "glyph": "Ò",
+        "unicode": "U+00D2",
+        "label": "Ò · U+00D2",
+        "file": "candidates/latin/u00d2.png",
+        "artwork": "exploratory",
+        "direction": "Uppercase O with a grave slanting down to the right. Keep the same base glyph shape as the isolated cap study if provided."
+      },
+      {
+        "glyph": "Ó",
+        "unicode": "U+00D3",
+        "label": "Ó · U+00D3",
+        "file": "candidates/latin/u00d3.png",
+        "artwork": "exploratory",
+        "direction": "Uppercase O with a acute rising to the right. Keep the same base glyph shape as the isolated cap study if provided."
+      },
+      {
+        "glyph": "Ô",
+        "unicode": "U+00D4",
+        "label": "Ô · U+00D4",
+        "file": "candidates/latin/u00d4.png",
+        "artwork": "exploratory",
+        "direction": "Uppercase O with a upward-pointing circumflex. Keep the same base glyph shape as the isolated cap study if provided."
+      },
+      {
+        "glyph": "Õ",
+        "unicode": "U+00D5",
+        "label": "Õ · U+00D5",
+        "file": "candidates/latin/u00d5.png",
+        "artwork": "exploratory",
+        "direction": "Uppercase O with a short clear tilde. Keep the same base glyph shape as the isolated cap study if provided."
+      },
+      {
+        "glyph": "Ö",
+        "unicode": "U+00D6",
+        "label": "Ö · U+00D6",
+        "file": "candidates/latin/u00d6.png",
+        "artwork": "exploratory",
+        "direction": "capital O plus two dots"
+      },
+      {
+        "glyph": "Ø",
+        "unicode": "U+00D8",
+        "label": "Ø · U+00D8",
+        "file": "candidates/latin/u00d8.png",
+        "artwork": "exploratory",
+        "direction": "Uppercase O with a clear thick diagonal slash rising through the large counter."
+      },
+      {
+        "glyph": "Ù",
+        "unicode": "U+00D9",
+        "label": "Ù · U+00D9",
+        "file": "candidates/latin/u00d9.png",
+        "artwork": "exploratory",
+        "direction": "Uppercase U with a grave slanting down to the right. Keep the same base glyph shape as the isolated cap study if provided."
+      },
+      {
+        "glyph": "Ú",
+        "unicode": "U+00DA",
+        "label": "Ú · U+00DA",
+        "file": "candidates/latin/u00da.png",
+        "artwork": "exploratory",
+        "direction": "Uppercase U with a acute rising to the right. Keep the same base glyph shape as the isolated cap study if provided."
+      },
+      {
+        "glyph": "Û",
+        "unicode": "U+00DB",
+        "label": "Û · U+00DB",
+        "file": "candidates/latin/u00db.png",
+        "artwork": "exploratory",
+        "direction": "Uppercase U with a upward-pointing circumflex. Keep the same base glyph shape as the isolated cap study if provided."
+      },
+      {
+        "glyph": "Ü",
+        "unicode": "U+00DC",
+        "label": "Ü · U+00DC",
+        "file": "candidates/latin/u00dc.png",
+        "artwork": "exploratory",
+        "direction": "capital U plus two dots"
+      },
+      {
+        "glyph": "Ý",
+        "unicode": "U+00DD",
+        "label": "Ý · U+00DD",
+        "file": "candidates/latin/u00dd.png",
+        "artwork": "exploratory",
+        "direction": "Uppercase Y with a acute rising to the right. Keep the same base glyph shape as the isolated cap study if provided."
+      },
+      {
+        "glyph": "Þ",
+        "unicode": "U+00DE",
+        "label": "Þ · U+00DE",
+        "file": "candidates/latin/u00de.png",
+        "artwork": "exploratory",
+        "direction": "Uppercase thorn with a clean heavy upright, generous P-like bowl situated midway down and room beneath it.",
+        "reviewNote": "First pass approached lowercase thorn. Compare u00de-v2 for the centered capital bowl."
+      },
+      {
+        "glyph": "Þ",
+        "unicode": "U+00DE",
+        "label": "u00de-v2",
+        "file": "candidates/latin/u00de-v2.png",
+        "artwork": "exploratory",
+        "direction": "Capital thorn U+00DE, Þ. Its continuous heavy left edge is straight and extends from cap height to the baseline. A broad D-like bowl is attached in the MIDDLE of that left upright. It has a wide open counter inside. The bowl is vertically centered on the stem and leaves visibly equal short extensions of the stem above and below. The extensions finish in squared cap and baseline ends, centered over each other. Avoid the taller top-stem and small bottom-tail shape of lowercase thorn."
+      },
+      {
+        "glyph": "Ł",
+        "unicode": "U+0141",
+        "label": "Ł · U+0141",
+        "file": "candidates/latin/u0141.png",
+        "artwork": "exploratory",
+        "direction": "A wide uppercase L with a short rising cross stroke through the heavy upright."
+      },
+      {
+        "glyph": "Œ",
+        "unicode": "U+0152",
+        "label": "Œ · U+0152",
+        "file": "candidates/latin/u0152.png",
+        "artwork": "exploratory",
+        "direction": "A joined uppercase OE form, a stout circular uppercase O bowl seamlessly joined to crisp E arms."
+      },
+      {
+        "glyph": "Ÿ",
+        "unicode": "U+0178",
+        "label": "Ÿ · U+0178",
+        "file": "candidates/latin/u0178.png",
+        "artwork": "exploratory",
+        "direction": "Uppercase Y with a two round and distinctly separated dots. Keep the same base glyph shape as the isolated cap study if provided."
+      },
+      {
+        "glyph": "ẞ",
+        "unicode": "U+1E9E",
+        "label": "ẞ · U+1E9E",
+        "file": "candidates/latin/u1e9e.png",
+        "artwork": "exploratory",
+        "direction": "Uppercase German sharp s with a prominent heavy stem, upper corner, and a single rounded lower right bowl. The silhouette must clearly read as ẞ, distinct from B.",
+        "reviewNote": "First pass approached a B silhouette. Compare u1e9e-v2 for the open lower bowl."
+      },
+      {
+        "glyph": "ẞ",
+        "unicode": "U+1E9E",
+        "label": "u1e9e-v2",
+        "file": "candidates/latin/u1e9e-v2.png",
+        "artwork": "exploratory",
+        "direction": "Capital sharp s, U+1E9E, ẞ. A heavy straight left upright and an angular roof at cap height, with a cut or bend on the upper right going diagonally down-left. The lower part sweeps smoothly down-right then curls left into a wide solid round lower terminal. The lower left terminal stops just before the upright, leaving a clearly visible opening. The top should read distinctively angular, and the lower bowl should stay OPEN at the left. Avoid two closed counters or a capital B."
+      },
+      {
+        "glyph": "ß",
+        "unicode": "U+00DF",
+        "label": "ß · U+00DF",
+        "file": "candidates/latin/u00df.png",
+        "artwork": "exploratory",
+        "direction": "German lowercase eszett with upright left stem, distinct upper curve and rounded lower terminal, keeping the resulting shape clearly distinct from B"
+      },
+      {
+        "glyph": "à",
+        "unicode": "U+00E0",
+        "label": "à · U+00E0",
+        "file": "candidates/latin/u00e0.png",
+        "artwork": "exploratory",
+        "direction": "a plus grave slanting down toward the right"
+      },
+      {
+        "glyph": "á",
+        "unicode": "U+00E1",
+        "label": "á · U+00E1",
+        "file": "candidates/latin/u00e1.png",
+        "artwork": "exploratory",
+        "direction": "a plus acute rising toward the right"
+      },
+      {
+        "glyph": "â",
+        "unicode": "U+00E2",
+        "label": "â · U+00E2",
+        "file": "candidates/latin/u00e2.png",
+        "artwork": "exploratory",
+        "direction": "a plus an upward pointed circumflex"
+      },
+      {
+        "glyph": "ã",
+        "unicode": "U+00E3",
+        "label": "ã · U+00E3",
+        "file": "candidates/latin/u00e3.png",
+        "artwork": "exploratory",
+        "direction": "a plus a short tilde"
+      },
+      {
+        "glyph": "ä",
+        "unicode": "U+00E4",
+        "label": "ä · U+00E4",
+        "file": "candidates/latin/u00e4.png",
+        "artwork": "exploratory",
+        "direction": "a plus two evenly spaced round dots"
+      },
+      {
+        "glyph": "å",
+        "unicode": "U+00E5",
+        "label": "å · U+00E5",
+        "file": "candidates/latin/u00e5.png",
+        "artwork": "exploratory",
+        "direction": "a plus an open round ring"
+      },
+      {
+        "glyph": "æ",
+        "unicode": "U+00E6",
+        "label": "æ · U+00E6",
+        "file": "candidates/latin/u00e6.png",
+        "artwork": "exploratory",
+        "direction": "lowercase a joined to lowercase e in one shared outline; the right aperture stays generous"
+      },
+      {
+        "glyph": "ç",
+        "unicode": "U+00E7",
+        "label": "ç · U+00E7",
+        "file": "candidates/latin/u00e7.png",
+        "artwork": "exploratory",
+        "direction": "c plus a short hooked cedilla below the baseline"
+      },
+      {
+        "glyph": "è",
+        "unicode": "U+00E8",
+        "label": "è · U+00E8",
+        "file": "candidates/latin/u00e8.png",
+        "artwork": "exploratory",
+        "direction": "e plus a descending grave"
+      },
+      {
+        "glyph": "é",
+        "unicode": "U+00E9",
+        "label": "é · U+00E9",
+        "file": "candidates/latin/u00e9.png",
+        "artwork": "exploratory",
+        "direction": "e plus a rising acute"
+      },
+      {
+        "glyph": "ê",
+        "unicode": "U+00EA",
+        "label": "ê · U+00EA",
+        "file": "candidates/latin/u00ea.png",
+        "artwork": "exploratory",
+        "direction": "e plus an upward pointed circumflex"
+      },
+      {
+        "glyph": "ë",
+        "unicode": "U+00EB",
+        "label": "ë · U+00EB",
+        "file": "candidates/latin/u00eb.png",
+        "artwork": "exploratory",
+        "direction": "e plus two round dots"
+      },
+      {
+        "glyph": "ì",
+        "unicode": "U+00EC",
+        "label": "ì · U+00EC",
+        "file": "candidates/latin/u00ec.png",
+        "artwork": "exploratory",
+        "direction": "dotless lowercase i plus grave with no dot"
+      },
+      {
+        "glyph": "í",
+        "unicode": "U+00ED",
+        "label": "í · U+00ED",
+        "file": "candidates/latin/u00ed.png",
+        "artwork": "exploratory",
+        "direction": "dotless lowercase i plus acute with no dot"
+      },
+      {
+        "glyph": "î",
+        "unicode": "U+00EE",
+        "label": "î · U+00EE",
+        "file": "candidates/latin/u00ee.png",
+        "artwork": "exploratory",
+        "direction": "dotless lowercase i plus circumflex with no dot"
+      },
+      {
+        "glyph": "ï",
+        "unicode": "U+00EF",
+        "label": "ï · U+00EF",
+        "file": "candidates/latin/u00ef.png",
+        "artwork": "exploratory",
+        "direction": "dotless lowercase i plus two dots"
+      },
+      {
+        "glyph": "ð",
+        "unicode": "U+00F0",
+        "label": "ð · U+00F0",
+        "file": "candidates/latin/u00f0.png",
+        "artwork": "exploratory",
+        "direction": "lowercase eth, a broad d-like closed bowl with a thick curved ascender and short straight crossing stroke",
+        "reviewNote": "First pass approached a b with a crossbar. Compare u00f0-v2 for the right-hand ascending stroke."
+      },
+      {
+        "glyph": "ð",
+        "unicode": "U+00F0",
+        "label": "u00f0-v2",
+        "file": "candidates/latin/u00f0-v2.png",
+        "artwork": "exploratory",
+        "direction": "Lowercase eth U+00F0, ð. Its bottom half is a complete very stout circular lowercase o with a generously open counter. The RIGHT side of that bowl continues UP into a curved, slanting ascender that bends up-left. Near its top there is one short straight stroke crossing the slanted ascender. The LEFT side of the bowl has no ascender at all. This character's spine lies on the right, unlike b, and flows into the bowl like a fat hooked tail."
+      },
+      {
+        "glyph": "ñ",
+        "unicode": "U+00F1",
+        "label": "ñ · U+00F1",
+        "file": "candidates/latin/u00f1.png",
+        "artwork": "exploratory",
+        "direction": "n plus a short tilde"
+      },
+      {
+        "glyph": "ò",
+        "unicode": "U+00F2",
+        "label": "ò · U+00F2",
+        "file": "candidates/latin/u00f2.png",
+        "artwork": "exploratory",
+        "direction": "o plus grave"
+      },
+      {
+        "glyph": "ó",
+        "unicode": "U+00F3",
+        "label": "ó · U+00F3",
+        "file": "candidates/latin/u00f3.png",
+        "artwork": "exploratory",
+        "direction": "o plus acute"
+      },
+      {
+        "glyph": "ô",
+        "unicode": "U+00F4",
+        "label": "ô · U+00F4",
+        "file": "candidates/latin/u00f4.png",
+        "artwork": "exploratory",
+        "direction": "o plus an upward pointed circumflex"
+      },
+      {
+        "glyph": "õ",
+        "unicode": "U+00F5",
+        "label": "õ · U+00F5",
+        "file": "candidates/latin/u00f5.png",
+        "artwork": "exploratory",
+        "direction": "o plus tilde"
+      },
+      {
+        "glyph": "ö",
+        "unicode": "U+00F6",
+        "label": "ö · U+00F6",
+        "file": "candidates/latin/u00f6.png",
+        "artwork": "exploratory",
+        "direction": "o plus two dots"
+      },
+      {
+        "glyph": "ø",
+        "unicode": "U+00F8",
+        "label": "ø · U+00F8",
+        "file": "candidates/latin/u00f8.png",
+        "artwork": "exploratory",
+        "direction": "the near-circular lowercase o with a clearly visible thick diagonal slash, maintaining a generous counter"
+      },
+      {
+        "glyph": "ù",
+        "unicode": "U+00F9",
+        "label": "ù · U+00F9",
+        "file": "candidates/latin/u00f9.png",
+        "artwork": "exploratory",
+        "direction": "u plus grave"
+      },
+      {
+        "glyph": "ú",
+        "unicode": "U+00FA",
+        "label": "ú · U+00FA",
+        "file": "candidates/latin/u00fa.png",
+        "artwork": "exploratory",
+        "direction": "u plus acute"
+      },
+      {
+        "glyph": "û",
+        "unicode": "U+00FB",
+        "label": "û · U+00FB",
+        "file": "candidates/latin/u00fb.png",
+        "artwork": "exploratory",
+        "direction": "u plus an upward pointed circumflex"
+      },
+      {
+        "glyph": "ü",
+        "unicode": "U+00FC",
+        "label": "ü · U+00FC",
+        "file": "candidates/latin/u00fc.png",
+        "artwork": "exploratory",
+        "direction": "u plus two dots"
+      },
+      {
+        "glyph": "ý",
+        "unicode": "U+00FD",
+        "label": "ý · U+00FD",
+        "file": "candidates/latin/u00fd.png",
+        "artwork": "exploratory",
+        "direction": "y plus acute"
+      },
+      {
+        "glyph": "þ",
+        "unicode": "U+00FE",
+        "label": "þ · U+00FE",
+        "file": "candidates/latin/u00fe.png",
+        "artwork": "exploratory",
+        "direction": "lowercase thorn, an upright with both ascender and descender and a broad bowl attached at x-height"
+      },
+      {
+        "glyph": "ÿ",
+        "unicode": "U+00FF",
+        "label": "ÿ · U+00FF",
+        "file": "candidates/latin/u00ff.png",
+        "artwork": "exploratory",
+        "direction": "y plus two dots"
+      },
+      {
+        "glyph": "ł",
+        "unicode": "U+0142",
+        "label": "ł · U+0142",
+        "file": "candidates/latin/u0142.png",
+        "artwork": "exploratory",
+        "direction": "a lowercase l with a short rising stroke through its middle, retaining the shape of the wordmark l"
+      },
+      {
+        "glyph": "œ",
+        "unicode": "U+0153",
+        "label": "œ · U+0153",
+        "file": "candidates/latin/u0153.png",
+        "artwork": "exploratory",
+        "direction": "lowercase o joined to lowercase e in one shared outline with a clear o counter and open e aperture"
+      }
+    ]
+  },
+  "extended-latin": {
+    "title": "additional Latin accents and letters",
+    "prompt": "A single high-resolution glyph study for Tailless Display. Image 1 is the canonical wordmark with very thick, compact lettering, crisp squared structural ends, rounded terminals and generous counters. Image 2 is the base letter or a one-letter format reference. Draw the exact one character specified, a large centered pale cream silhouette on flat deep indigo. Keep every mark within the border and use generous margins. All shapes are flat solid fills, with clean intentional curves and corners. No shadow, labels, other letters, mascot, texture, or border.",
+    "generator": "Built-in ImageGen",
+    "studies": [
+      {
+        "glyph": "Ą",
+        "unicode": "U+0104",
+        "label": "Ą · U+0104",
+        "file": "candidates/extended-latin/u0104.png",
+        "artwork": "exploratory",
+        "direction": "Draw A with right-hooking ogonek attached just below the right foot.",
+        "baseGlyph": "A"
+      },
+      {
+        "glyph": "ą",
+        "unicode": "U+0105",
+        "label": "ą · U+0105",
+        "file": "candidates/extended-latin/u0105.png",
+        "artwork": "exploratory",
+        "direction": "Draw a with right-hooking ogonek attached just below the right foot.",
+        "baseGlyph": "a"
+      },
+      {
+        "glyph": "Ć",
+        "unicode": "U+0106",
+        "label": "Ć · U+0106",
+        "file": "candidates/extended-latin/u0106.png",
+        "artwork": "exploratory",
+        "direction": "Draw C with single acute rising to the right.",
+        "baseGlyph": "C"
+      },
+      {
+        "glyph": "ć",
+        "unicode": "U+0107",
+        "label": "ć · U+0107",
+        "file": "candidates/extended-latin/u0107.png",
+        "artwork": "exploratory",
+        "direction": "Draw c with single acute rising to the right.",
+        "baseGlyph": "c"
+      },
+      {
+        "glyph": "Č",
+        "unicode": "U+010C",
+        "label": "Č · U+010C",
+        "file": "candidates/extended-latin/u010c.png",
+        "artwork": "exploratory",
+        "direction": "Draw C with downward-pointing caron.",
+        "baseGlyph": "C"
+      },
+      {
+        "glyph": "č",
+        "unicode": "U+010D",
+        "label": "č · U+010D",
+        "file": "candidates/extended-latin/u010d.png",
+        "artwork": "exploratory",
+        "direction": "Draw c with downward-pointing caron.",
+        "baseGlyph": "c"
+      },
+      {
+        "glyph": "Ę",
+        "unicode": "U+0118",
+        "label": "Ę · U+0118",
+        "file": "candidates/extended-latin/u0118.png",
+        "artwork": "exploratory",
+        "direction": "Draw E with small hooked ogonek attached below the right edge.",
+        "baseGlyph": "E"
+      },
+      {
+        "glyph": "ę",
+        "unicode": "U+0119",
+        "label": "ę · U+0119",
+        "file": "candidates/extended-latin/u0119.png",
+        "artwork": "exploratory",
+        "direction": "Draw e with small hooked ogonek attached below the right terminal.",
+        "baseGlyph": "e"
+      },
+      {
+        "glyph": "Ě",
+        "unicode": "U+011A",
+        "label": "Ě · U+011A",
+        "file": "candidates/extended-latin/u011a.png",
+        "artwork": "exploratory",
+        "direction": "Draw E with downward-pointing caron.",
+        "baseGlyph": "E"
+      },
+      {
+        "glyph": "ě",
+        "unicode": "U+011B",
+        "label": "ě · U+011B",
+        "file": "candidates/extended-latin/u011b.png",
+        "artwork": "exploratory",
+        "direction": "Draw e with downward-pointing caron.",
+        "baseGlyph": "e"
+      },
+      {
+        "glyph": "Ğ",
+        "unicode": "U+011E",
+        "label": "Ğ · U+011E",
+        "file": "candidates/extended-latin/u011e.png",
+        "artwork": "exploratory",
+        "direction": "Draw G with shallow round U-shaped breve above the cap.",
+        "baseGlyph": "G"
+      },
+      {
+        "glyph": "ğ",
+        "unicode": "U+011F",
+        "label": "ğ · U+011F",
+        "file": "candidates/extended-latin/u011f.png",
+        "artwork": "exploratory",
+        "direction": "Draw g with shallow round U-shaped breve above the glyph.",
+        "baseGlyph": "g"
+      },
+      {
+        "glyph": "İ",
+        "unicode": "U+0130",
+        "label": "İ · U+0130",
+        "file": "candidates/extended-latin/u0130.png",
+        "artwork": "exploratory",
+        "direction": "Draw I with one round dot above a distinct slabbed uppercase I.",
+        "baseGlyph": "I"
+      },
+      {
+        "glyph": "ı",
+        "unicode": "U+0131",
+        "label": "ı · U+0131",
+        "file": "candidates/extended-latin/u0131.png",
+        "artwork": "exploratory",
+        "direction": "Draw i with no dot or mark at all above the lowercase i stem and slab-like foot.",
+        "baseGlyph": "i"
+      },
+      {
+        "glyph": "Ń",
+        "unicode": "U+0143",
+        "label": "Ń · U+0143",
+        "file": "candidates/extended-latin/u0143.png",
+        "artwork": "exploratory",
+        "direction": "Draw N with single acute rising to the right.",
+        "baseGlyph": "N"
+      },
+      {
+        "glyph": "ń",
+        "unicode": "U+0144",
+        "label": "ń · U+0144",
+        "file": "candidates/extended-latin/u0144.png",
+        "artwork": "exploratory",
+        "direction": "Draw n with single acute rising to the right.",
+        "baseGlyph": "n"
+      },
+      {
+        "glyph": "Ő",
+        "unicode": "U+0150",
+        "label": "Ő · U+0150",
+        "file": "candidates/extended-latin/u0150.png",
+        "artwork": "exploratory",
+        "direction": "Draw O with two same-sized parallel acute strokes rising to the right.",
+        "baseGlyph": "O"
+      },
+      {
+        "glyph": "ő",
+        "unicode": "U+0151",
+        "label": "ő · U+0151",
+        "file": "candidates/extended-latin/u0151.png",
+        "artwork": "exploratory",
+        "direction": "Draw o with two same-sized parallel acute strokes rising to the right.",
+        "baseGlyph": "o"
+      },
+      {
+        "glyph": "Ř",
+        "unicode": "U+0158",
+        "label": "Ř · U+0158",
+        "file": "candidates/extended-latin/u0158.png",
+        "artwork": "exploratory",
+        "direction": "Draw R with downward-pointing caron.",
+        "baseGlyph": "R"
+      },
+      {
+        "glyph": "ř",
+        "unicode": "U+0159",
+        "label": "ř · U+0159",
+        "file": "candidates/extended-latin/u0159.png",
+        "artwork": "exploratory",
+        "direction": "Draw r with downward-pointing caron.",
+        "baseGlyph": "r"
+      },
+      {
+        "glyph": "Ś",
+        "unicode": "U+015A",
+        "label": "Ś · U+015A",
+        "file": "candidates/extended-latin/u015a.png",
+        "artwork": "exploratory",
+        "direction": "Draw S with single acute rising to the right.",
+        "baseGlyph": "S"
+      },
+      {
+        "glyph": "ś",
+        "unicode": "U+015B",
+        "label": "ś · U+015B",
+        "file": "candidates/extended-latin/u015b.png",
+        "artwork": "exploratory",
+        "direction": "Draw s with single acute rising to the right.",
+        "baseGlyph": "s"
+      },
+      {
+        "glyph": "Š",
+        "unicode": "U+0160",
+        "label": "Š · U+0160",
+        "file": "candidates/extended-latin/u0160.png",
+        "artwork": "exploratory",
+        "direction": "Draw S with downward-pointing caron.",
+        "baseGlyph": "S"
+      },
+      {
+        "glyph": "š",
+        "unicode": "U+0161",
+        "label": "š · U+0161",
+        "file": "candidates/extended-latin/u0161.png",
+        "artwork": "exploratory",
+        "direction": "Draw s with downward-pointing caron.",
+        "baseGlyph": "s"
+      },
+      {
+        "glyph": "Ș",
+        "unicode": "U+0218",
+        "label": "Ș · U+0218",
+        "file": "candidates/extended-latin/u0218.png",
+        "artwork": "exploratory",
+        "direction": "Draw S with detached comma below the glyph with no long cedilla hook.",
+        "baseGlyph": "S"
+      },
+      {
+        "glyph": "ș",
+        "unicode": "U+0219",
+        "label": "ș · U+0219",
+        "file": "candidates/extended-latin/u0219.png",
+        "artwork": "exploratory",
+        "direction": "Draw s with detached comma below the glyph with no long cedilla hook.",
+        "baseGlyph": "s"
+      },
+      {
+        "glyph": "Ț",
+        "unicode": "U+021A",
+        "label": "Ț · U+021A",
+        "file": "candidates/extended-latin/u021a.png",
+        "artwork": "exploratory",
+        "direction": "Draw T with detached comma below the upright with clear space.",
+        "baseGlyph": "T"
+      },
+      {
+        "glyph": "ț",
+        "unicode": "U+021B",
+        "label": "ț · U+021B",
+        "file": "candidates/extended-latin/u021b.png",
+        "artwork": "exploratory",
+        "direction": "Draw t with detached comma below the upright with clear space.",
+        "baseGlyph": "t"
+      },
+      {
+        "glyph": "Ű",
+        "unicode": "U+0170",
+        "label": "Ű · U+0170",
+        "file": "candidates/extended-latin/u0170.png",
+        "artwork": "exploratory",
+        "direction": "Draw U with two same-sized parallel acute strokes rising to the right.",
+        "baseGlyph": "U"
+      },
+      {
+        "glyph": "ű",
+        "unicode": "U+0171",
+        "label": "ű · U+0171",
+        "file": "candidates/extended-latin/u0171.png",
+        "artwork": "exploratory",
+        "direction": "Draw u with two same-sized parallel acute strokes rising to the right.",
+        "baseGlyph": "u"
+      },
+      {
+        "glyph": "Ź",
+        "unicode": "U+0179",
+        "label": "Ź · U+0179",
+        "file": "candidates/extended-latin/u0179.png",
+        "artwork": "exploratory",
+        "direction": "Draw Z with single acute rising to the right.",
+        "baseGlyph": "Z"
+      },
+      {
+        "glyph": "ź",
+        "unicode": "U+017A",
+        "label": "ź · U+017A",
+        "file": "candidates/extended-latin/u017a.png",
+        "artwork": "exploratory",
+        "direction": "Draw z with single acute rising to the right.",
+        "baseGlyph": "z"
+      },
+      {
+        "glyph": "Ż",
+        "unicode": "U+017B",
+        "label": "Ż · U+017B",
+        "file": "candidates/extended-latin/u017b.png",
+        "artwork": "exploratory",
+        "direction": "Draw Z with one round dot above the glyph.",
+        "baseGlyph": "Z"
+      },
+      {
+        "glyph": "ż",
+        "unicode": "U+017C",
+        "label": "ż · U+017C",
+        "file": "candidates/extended-latin/u017c.png",
+        "artwork": "exploratory",
+        "direction": "Draw z with one round dot above the glyph.",
+        "baseGlyph": "z"
+      },
+      {
+        "glyph": "Ž",
+        "unicode": "U+017D",
+        "label": "Ž · U+017D",
+        "file": "candidates/extended-latin/u017d.png",
+        "artwork": "exploratory",
+        "direction": "Draw Z with downward-pointing caron.",
+        "baseGlyph": "Z"
+      },
+      {
+        "glyph": "ž",
+        "unicode": "U+017E",
+        "label": "ž · U+017E",
+        "file": "candidates/extended-latin/u017e.png",
+        "artwork": "exploratory",
+        "direction": "Draw z with downward-pointing caron.",
+        "baseGlyph": "z"
+      },
+      {
+        "glyph": "Ă",
+        "unicode": "U+0102",
+        "label": "Ă · U+0102",
+        "file": "candidates/extended-latin/u0102.png",
+        "artwork": "exploratory",
+        "direction": "Draw A with shallow round U-shaped breve above the cap.",
+        "baseGlyph": "A"
+      },
+      {
+        "glyph": "ă",
+        "unicode": "U+0103",
+        "label": "ă · U+0103",
+        "file": "candidates/extended-latin/u0103.png",
+        "artwork": "exploratory",
+        "direction": "Draw a with shallow round U-shaped breve above the glyph.",
+        "baseGlyph": "a"
+      }
+    ]
+  },
+  "alternates": {
+    "title": "lowercase alternate studies",
+    "prompt": "Tailless Display glyph development. Image 1 is the canonical Tailless wordmark, the construction reference for broad compact proportions, very heavy stems and counter balance, crisp right-angle tops and occasionally sculpted terminal joins. Image 2 shows either a matching base glyph or the overall cream-on-indigo standalone study treatment. Draw exactly one glyph as a centered, very large warm cream silhouette on a flat deep indigo square. Keep all edges, descenders and accents within generous margins. Flat fills, clean smooth curves and sharp intentional corners. No gradients, lighting, texture, text labels, decorations, borders or other letters.",
+    "generator": "Built-in ImageGen",
+    "studies": [
+      {
+        "glyph": "a",
+        "unicode": "U+0061",
+        "label": "a-wider",
+        "file": "candidates/alternates/a-wider.png",
+        "artwork": "exploratory",
+        "direction": "Draw the double-storey lowercase a from Image 1. Aim for width a little larger than x-height. Preserve the heavy lower bowl, generous counter, compact top arch, round lower-right terminal, and one tapered cut where it meets the stem."
+      },
+      {
+        "glyph": "i",
+        "unicode": "U+0069",
+        "label": "i-wider",
+        "file": "candidates/alternates/i-wider.png",
+        "artwork": "exploratory",
+        "direction": "Draw the lowercase i in Image 1 with its upper shoulder and wide flat-bottom softened slab foot and round dot. The target is broad and hefty like the original, with the whole glyph width about 45 percent of its height."
+      },
+      {
+        "glyph": "l",
+        "unicode": "U+006C",
+        "label": "l-narrow-terminal",
+        "file": "candidates/alternates/l-narrow-terminal.png",
+        "artwork": "exploratory",
+        "direction": "Draw a quiet alternate of the LOWERCASE l on the right in the double-l pair shown in Image 1. Tall clean right-angle crown, heavy straight shaft, narrowed round foot and restrained inner cut. Preserve the original squat gestalt. Render one lowercase l."
+      },
+      {
+        "glyph": "s",
+        "unicode": "U+0073",
+        "label": "s-double-cut",
+        "file": "candidates/alternates/s-double-cut.png",
+        "artwork": "exploratory",
+        "direction": "Draw one compact bold lower-case s as in the logo, with a tapered incision at each of the two curved terminal joins, upper-right and lower-left. Keep cuts small and clean, the lower bowl fuller, and the two apertures open."
+      }
+    ]
+  },
+  "symbols": {
+    "title": "punctuation, currency and mathematical symbols",
+    "prompt": "Tailless Display typography development. Image 1 is the canonical Tailless wordmark and the authoritative reference for very heavy strokes, compact weight and crisp ends combined with subtly scooped round joins. Image 2 establishes the standalone study format. Draw the symbol alone as a centered warm cream silhouette on a perfectly flat deep indigo square with generous margins. Smooth clean contours and flat fills. No gradients, shadows, texture, border, labels, other letters or other symbols.",
+    "generator": "Built-in ImageGen",
+    "studies": [
+      {
+        "glyph": ".",
+        "unicode": "U+002E",
+        "label": "period",
+        "file": "candidates/symbols/period.png",
+        "artwork": "exploratory",
+        "direction": "A sturdy circular dot centered on its own small canvas footprint, exactly one dot."
+      },
+      {
+        "glyph": ",",
+        "unicode": "U+002C",
+        "label": "comma",
+        "file": "candidates/symbols/comma.png",
+        "artwork": "exploratory",
+        "direction": "A round punctuation dot with a short bent descending tail, like a small carved gecko-tail ending."
+      },
+      {
+        "glyph": ":",
+        "unicode": "U+003A",
+        "label": "colon",
+        "file": "candidates/symbols/colon.png",
+        "artwork": "exploratory",
+        "direction": "Exactly two identical round dots in a vertical line, with balanced space between."
+      },
+      {
+        "glyph": ";",
+        "unicode": "U+003B",
+        "label": "semicolon",
+        "file": "candidates/symbols/semicolon.png",
+        "artwork": "exploratory",
+        "direction": "A top round dot and a separate comma below with a subtly curved tail."
+      },
+      {
+        "glyph": "!",
+        "unicode": "U+0021",
+        "label": "exclamation",
+        "file": "candidates/symbols/exclamation.png",
+        "artwork": "exploratory",
+        "direction": "A stout upright mark with a flat crown, subtly narrowing downward, with one clearly separated round dot beneath."
+      },
+      {
+        "glyph": "?",
+        "unicode": "U+003F",
+        "label": "question",
+        "file": "candidates/symbols/question.png",
+        "artwork": "exploratory",
+        "direction": "A prominent wide upper hook, generous open inner curve and a separate round dot underneath."
+      },
+      {
+        "glyph": "…",
+        "unicode": "U+2026",
+        "label": "ellipsis",
+        "file": "candidates/symbols/ellipsis.png",
+        "artwork": "exploratory",
+        "direction": "Exactly three same-size round dots, evenly spaced on one horizontal baseline."
+      },
+      {
+        "glyph": "‘",
+        "unicode": "U+2018",
+        "label": "quote-single-open",
+        "file": "candidates/symbols/quote-single-open.png",
+        "artwork": "exploratory",
+        "direction": "An opening curly single quote. A single comma-like form high in the air, shaped as a ‘ and opening toward the right."
+      },
+      {
+        "glyph": "’",
+        "unicode": "U+2019",
+        "label": "quote-single-close",
+        "file": "candidates/symbols/quote-single-close.png",
+        "artwork": "exploratory",
+        "direction": "A closing curly apostrophe. A single comma-like form high in the air, shaped as a ’."
+      },
+      {
+        "glyph": "“",
+        "unicode": "U+201C",
+        "label": "quote-double-open",
+        "file": "candidates/symbols/quote-double-open.png",
+        "artwork": "exploratory",
+        "direction": "A single opening curly double-quote glyph made from exactly two side-by-side ‘ marks. Thick rounded heads and short curved tails.",
+        "reviewNote": "First pass opens with upright stems. Compare quote-double-open-v2 for the form paired with the single opening quote."
+      },
+      {
+        "glyph": "”",
+        "unicode": "U+201D",
+        "label": "quote-double-close",
+        "file": "candidates/symbols/quote-double-close.png",
+        "artwork": "exploratory",
+        "direction": "A single closing curly double-quote glyph made from exactly two side-by-side ’ marks. Thick rounded heads and short curved tails."
+      },
+      {
+        "glyph": "-",
+        "unicode": "U+002D",
+        "label": "hyphen",
+        "file": "candidates/symbols/hyphen.png",
+        "artwork": "exploratory",
+        "direction": "One short horizontal bar with gently softened corners and square-ish flat ends. Make it clearly shorter than an en dash."
+      },
+      {
+        "glyph": "–",
+        "unicode": "U+2013",
+        "label": "en-dash",
+        "file": "candidates/symbols/en-dash.png",
+        "artwork": "exploratory",
+        "direction": "One horizontal straight bar, medium length about half a capital M advance, with clean square ends."
+      },
+      {
+        "glyph": "—",
+        "unicode": "U+2014",
+        "label": "em-dash",
+        "file": "candidates/symbols/em-dash.png",
+        "artwork": "exploratory",
+        "direction": "One distinctly long horizontal straight bar, about a full capital M advance and with crisp flat square ends."
+      },
+      {
+        "glyph": "(",
+        "unicode": "U+0028",
+        "label": "paren-open",
+        "file": "candidates/symbols/paren-open.png",
+        "artwork": "exploratory",
+        "direction": "One opening parenthesis, a thick clean left arc with subtly tapered ends, open toward the right."
+      },
+      {
+        "glyph": ")",
+        "unicode": "U+0029",
+        "label": "paren-close",
+        "file": "candidates/symbols/paren-close.png",
+        "artwork": "exploratory",
+        "direction": "One closing parenthesis, a thick clean right arc with subtly tapered ends, open toward the left."
+      },
+      {
+        "glyph": "/",
+        "unicode": "U+002F",
+        "label": "slash",
+        "file": "candidates/symbols/slash.png",
+        "artwork": "exploratory",
+        "direction": "One clear heavy forward slash rising toward the right, with flat-capped ends."
+      },
+      {
+        "glyph": "&",
+        "unicode": "U+0026",
+        "label": "ampersand",
+        "file": "candidates/symbols/ampersand.png",
+        "artwork": "exploratory",
+        "direction": "A clearly legible heavy traditional ampersand with open counters and a single rounded lower-right terminal."
+      },
+      {
+        "glyph": "@",
+        "unicode": "U+0040",
+        "label": "at",
+        "file": "candidates/symbols/at.png",
+        "artwork": "exploratory",
+        "direction": "A clearly legible heavy at sign with a broad circular enclosing stroke and an open outer ending. Inner a readable at small size."
+      },
+      {
+        "glyph": "$",
+        "unicode": "U+0024",
+        "label": "dollar",
+        "file": "candidates/symbols/dollar.png",
+        "artwork": "exploratory",
+        "direction": "A sturdy S with one clear upright stem crossing it. Keep the total figure width compatible with the numerals."
+      },
+      {
+        "glyph": "¢",
+        "unicode": "U+00A2",
+        "label": "cent",
+        "file": "candidates/symbols/cent.png",
+        "artwork": "exploratory",
+        "direction": "A compact c with a clearly cut upright stroke across it, generous aperture, stout weight."
+      },
+      {
+        "glyph": "€",
+        "unicode": "U+20AC",
+        "label": "euro",
+        "file": "candidates/symbols/euro.png",
+        "artwork": "exploratory",
+        "direction": "A broad C-like euro symbol with a clear opening and two crisp parallel horizontal bars across the middle."
+      },
+      {
+        "glyph": "£",
+        "unicode": "U+00A3",
+        "label": "pound",
+        "file": "candidates/symbols/pound.png",
+        "artwork": "exploratory",
+        "direction": "The traditional pound sterling sign with a curved top hook, crisp middle crossbar, and wide squared bottom bar."
+      },
+      {
+        "glyph": "¥",
+        "unicode": "U+00A5",
+        "label": "yen",
+        "file": "candidates/symbols/yen.png",
+        "artwork": "exploratory",
+        "direction": "A square-ended capital Y with clearly separated two parallel horizontal crossbars."
+      },
+      {
+        "glyph": "+",
+        "unicode": "U+002B",
+        "label": "plus",
+        "file": "candidates/symbols/plus.png",
+        "artwork": "exploratory",
+        "direction": "Two same-weight square-ended straight bars crossing at their midpoints at right angles."
+      },
+      {
+        "glyph": "−",
+        "unicode": "U+2212",
+        "label": "minus",
+        "file": "candidates/symbols/minus.png",
+        "artwork": "exploratory",
+        "direction": "A single heavy straight horizontal bar, wider than a hyphen and vertically centered. Crisp square ends."
+      },
+      {
+        "glyph": "×",
+        "unicode": "U+00D7",
+        "label": "multiply",
+        "file": "candidates/symbols/multiply.png",
+        "artwork": "exploratory",
+        "direction": "A centered multiplication cross with four squared ends and two equidistant diagonal strokes. Keep it compact and balanced."
+      },
+      {
+        "glyph": "÷",
+        "unicode": "U+00F7",
+        "label": "divide",
+        "file": "candidates/symbols/divide.png",
+        "artwork": "exploratory",
+        "direction": "A centered square-ended horizontal bar with exactly one separated round dot above and one below."
+      },
+      {
+        "glyph": "=",
+        "unicode": "U+003D",
+        "label": "equals",
+        "file": "candidates/symbols/equals.png",
+        "artwork": "exploratory",
+        "direction": "Exactly two parallel equal-length horizontal bars with crisp flat ends."
+      },
+      {
+        "glyph": "%",
+        "unicode": "U+0025",
+        "label": "percent",
+        "file": "candidates/symbols/percent.png",
+        "artwork": "exploratory",
+        "direction": "A heavy diagonal stroke with one small thick circular countered loop at top-left and one at bottom-right."
+      },
+      {
+        "glyph": "#",
+        "unicode": "U+0023",
+        "label": "number-sign",
+        "file": "candidates/symbols/number-sign.png",
+        "artwork": "exploratory",
+        "direction": "Two stout slightly leaning vertical strokes intersecting two horizontal strokes. Keep the central opening clear."
+      },
+      {
+        "glyph": "“",
+        "unicode": "U+201C",
+        "label": "quote-double-open-v2",
+        "file": "candidates/symbols/quote-double-open-v2.png",
+        "artwork": "exploratory",
+        "direction": "Draw exactly two side-by-side matching copies of the opening single quotation mark in image 2. Together they make a single opening double quotation mark U+201C, “. Each component has its round mass at the bottom with a short smooth angled or curving tail rising up and to the right. Both opening marks must match and have a clear gap. Their curved tails are slender and clean. No vertical shafts or stems. Keep the palette of the second image, flat creamy lettering on deep indigo. No other symbols or letters."
+      }
+    ]
+  }
+}

@@ -3,7 +3,7 @@ Tailless Display is a heavyweight display face derived from the Tailless project
 
 ## Source and build
 - `sources/TaillessDisplay-Regular.ufo/` is the editable source. One GLIF file per glyph holds the outline and advance. Kern pairs and OpenType features have their own files. [UFO specification](https://unifiedfontobject.org/versions/ufo3/)
-- `references/originals/` preserves the canonical wordmark, supplied standalone studies, and the earlier approved i mask. `references/candidates/` holds new individual PNGs awaiting review. [Image prompts](references/prompt.md)
+- `references/originals/` preserves the canonical wordmark, supplied standalone studies, and the earlier approved i mask. `references/candidates/` holds new individual PNGs awaiting review. [Artwork review](references/README.md) · [Lowercase image prompts](references/prompt.md)
 - [glyphs.json](glyphs.json) tracks the artwork decision, links the references, and records outline progress and optical validation independently. The artwork state is `missing`, `exploratory`, or `approved`. Outline state is empty, `prototype`, or `vectorized`. Set `validated` only after someone has compared the outline, weight, side bearings, and spacing against the reference and specimen.
 
 The build uses locked Python packages through uv. fontmake compiles static CFF OTF and TrueType TTF directly from the UFO. fontTools converts the TTF to WOFF2 and validates package tables. HarfBuzz checks glyph substitution in all three formats and shapes the specimen. [fontmake](https://github.com/googlefonts/fontmake) · [fontTools WOFF2](https://fonttools.readthedocs.io/en/stable/ttLib/woff2.html) · [HarfBuzz](https://harfbuzz.github.io/harfbuzz-hb-shape.html)
@@ -15,7 +15,7 @@ uv run --locked python scripts/check_font.py
 uv run --locked python scripts/render_specimens.py
 ```
 
-The build writes desktop fonts, the WOFF2, license notices, and two PNG specimens under `dist/`. The type specimen shows guide lines, spacing in words, several display sizes, and contextual forms. The artwork sheet presents the separate PNGs. Use the same locked environment and compare builds in two output directories to check reproducibility. Add the FontBakery universal profile when preparing a public release. [FontBakery CLI](https://fontbakery.readthedocs.io/en/latest/user/USAGE.html)
+The build writes desktop fonts, the WOFF2, and license notices under `dist/`. The type specimen shows guide lines, spacing in words, several display sizes, and contextual forms. The artwork sheets present the separate PNGs by family. Use the same locked environment and compare builds in two output directories to check reproducibility. Add the FontBakery universal profile when preparing a public release. [FontBakery CLI](https://fontbakery.readthedocs.io/en/latest/user/USAGE.html)
 
 ## Raster review and outline editing
 Review individual PNGs alongside the full wordmark. The logo's lowercase a is slightly wider than it is tall. The ascenders, bowl widths, and counters should be judged together at a common baseline and x-height. Preserve hard corners on straight crowns and crossbars, and keep rounded terminals and incision tips distinct.
@@ -35,4 +35,4 @@ For future weight, width, optical size, roundness, or cut-in depth, add compatib
 ## Distribution
 This font carries the [SIL Open Font License 1.1](OFL.txt) and [credits](CREDITS.txt). For a public GitHub release, tag the source and attach the OTF, TTF, WOFF2, specimen, and notices. Review which original logo artwork and unpublished studies are intended for public distribution. The font license covers the font software. Keep separately distributed brand artwork's terms clear. [SIL distribution guidance](https://openfontlicense.org/ofl-faq/)
 
-The official Tail Editor theme is the proposed parent for the font submodule. Work inside `fonts/tailless-display/`, publish the font commit first, and record that commit in the theme. The app already pins the official theme as a submodule. Update that pin when the app should pick up the new theme. A fresh checkout needs recursive submodules. The theme can continue carrying its own third-party fonts independently.
+The official Tail Editor theme tracks this repository as the `fonts/tailless-display/` submodule. Work inside that directory, publish the font commit first, and record that commit in the theme. The app pins the official theme separately and uses the bundled WOFF2 for the editor. Initialize the nested submodule when you want the font source. [Official Tail Editor theme](https://github.com/jcklpe/tailless-tail-editor-theme)
