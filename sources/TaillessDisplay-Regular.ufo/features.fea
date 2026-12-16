@@ -1,0 +1,37 @@
+languagesystem DFLT dflt;
+languagesystem latn dflt;
+
+# After substitution, s.upper breaks the pair so the next s stays in the default form.
+feature calt {
+    sub s s' by s.upper;
+} calt;
+
+feature salt {
+    sub s from [s.upper];
+    sub c from [c.upper c.lower];
+} salt;
+
+feature ss01 {
+    featureNames { name "Upper cut-in s"; };
+    sub s by s.upper;
+} ss01;
+
+feature ss02 {
+    featureNames { name "Upper cut-in c"; };
+    sub c by c.upper;
+} ss02;
+
+feature ss03 {
+    featureNames { name "Lower cut-in c"; };
+    sub c by c.lower;
+} ss03;
+
+feature cv01 {
+    cvParameters {
+        FeatUILabelNameID { name 3 1 0x0409 "c terminal cut-in"; };
+        ParamUILabelNameID { name 3 1 0x0409 "Upper"; };
+        ParamUILabelNameID { name 3 1 0x0409 "Lower"; };
+        Character 0x0063;
+    };
+    sub c from [c.upper c.lower];
+} cv01;

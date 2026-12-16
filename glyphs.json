@@ -1,0 +1,310 @@
+{
+  "coverage": {
+    "lowercase": "abcdefghijklmnopqrstuvwxyz",
+    "uppercase": {
+      "characters": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "outline": "prototype",
+      "artwork": "exploratory"
+    },
+    "numerals": {
+      "characters": "0123456789",
+      "outline": "prototype",
+      "artwork": "exploratory"
+    },
+    "punctuationAndSymbols": {
+      "characters": " -.,:;!?'\"/()_+&@",
+      "outline": "prototype",
+      "artwork": "exploratory"
+    },
+    "remaining": [
+      "Typographic quotes and dashes",
+      "Additional punctuation, currency, and math symbols",
+      "Common Latin accented characters",
+      "Approved ligatures"
+    ]
+  },
+  "glyphs": {
+    "a": {
+      "artwork": "approved",
+      "outline": "vectorized",
+      "validated": false,
+      "references": [
+        "references/originals/a.png"
+      ],
+      "notes": "Standalone outline already in the font. Compare its width to the canonical wordmark before final spacing."
+    },
+    "b": {
+      "artwork": "approved",
+      "outline": "vectorized",
+      "validated": false,
+      "references": [
+        "references/originals/b.png"
+      ],
+      "notes": "Art direction approved. Compare the bowl and counter with d and o at a common x-height."
+    },
+    "c": {
+      "artwork": "exploratory",
+      "outline": "prototype",
+      "validated": false,
+      "references": [
+        "references/originals/c-plain.png"
+      ],
+      "notes": "Inherited base c. Standalone plain c is an exploratory reference. Cut-in studies are recorded under c.upper and c.lower."
+    },
+    "d": {
+      "artwork": "approved",
+      "outline": "vectorized",
+      "validated": false,
+      "references": [
+        "references/originals/d.png"
+      ],
+      "notes": "Art direction approved. Compare the upper stem with b and the weight of the rounded-square foot."
+    },
+    "e": {
+      "artwork": "approved",
+      "outline": "vectorized",
+      "validated": false,
+      "references": [
+        "references/originals/tailless-wordmark.webp",
+        "references/originals/e-logo-crop.png"
+      ]
+    },
+    "f": {
+      "artwork": "exploratory",
+      "outline": "prototype",
+      "validated": false,
+      "references": [
+        "references/candidates/f.png"
+      ],
+      "notes": "Review the blunt upper hook and the left-weighted slab foot."
+    },
+    "g": {
+      "artwork": "exploratory",
+      "outline": "prototype",
+      "validated": false,
+      "references": [
+        "references/candidates/g.png"
+      ],
+      "notes": "Review the longer descender and whether the loop has enough room."
+    },
+    "h": {
+      "artwork": "exploratory",
+      "outline": "prototype",
+      "validated": false,
+      "references": [
+        "references/candidates/h-v2.png",
+        "references/candidates/h.png"
+      ],
+      "notes": "Review the second image with a flat-bottomed left slab and larger right terminal."
+    },
+    "i": {
+      "artwork": "approved",
+      "outline": "vectorized",
+      "validated": false,
+      "references": [
+        "references/originals/i-mask.png"
+      ],
+      "notes": "Inherited official standalone outline and its normalized source mask. Compare the shoulder and width with the wordmark."
+    },
+    "j": {
+      "artwork": "approved",
+      "outline": "vectorized",
+      "validated": false,
+      "references": [
+        "references/originals/j.png"
+      ],
+      "notes": "Design accepted in the art thread. Check alignment of the shoulder and dot against i."
+    },
+    "k": {
+      "artwork": "exploratory",
+      "outline": "prototype",
+      "validated": false,
+      "references": [
+        "references/candidates/k.png"
+      ],
+      "notes": "Review the lower-right terminal and the cut-in between stem and leg."
+    },
+    "l": {
+      "artwork": "approved",
+      "outline": "vectorized",
+      "validated": false,
+      "references": [
+        "references/originals/tailless-wordmark.webp",
+        "references/originals/l-logo-crop.png",
+        "references/originals/l-study.png"
+      ],
+      "notes": "The revised outline uses the first l in the canonical wordmark. The second logo l is a possible alternate."
+    },
+    "m": {
+      "artwork": "exploratory",
+      "outline": "prototype",
+      "validated": false,
+      "references": [
+        "references/candidates/m.png"
+      ],
+      "notes": "Review the height and variation of the three slab feet."
+    },
+    "n": {
+      "artwork": "exploratory",
+      "outline": "prototype",
+      "validated": false,
+      "references": [
+        "references/candidates/n.png"
+      ],
+      "notes": "Review the contrasting feet and the cut at the right terminal."
+    },
+    "o": {
+      "artwork": "exploratory",
+      "outline": "prototype",
+      "validated": false,
+      "references": [
+        "references/candidates/o.png"
+      ],
+      "notes": "Review the outer circle and counter for optical balance."
+    },
+    "p": {
+      "artwork": "exploratory",
+      "outline": "prototype",
+      "validated": false,
+      "references": [
+        "references/candidates/p-v2.png",
+        "references/candidates/p.png"
+      ],
+      "notes": "Review both descender treatments against the Tailless Spec wordmark."
+    },
+    "q": {
+      "artwork": "exploratory",
+      "outline": "prototype",
+      "validated": false,
+      "references": [
+        "references/candidates/q-v2.png",
+        "references/candidates/q.png"
+      ],
+      "notes": "Prefer the second study, where the right stem descends and does not rise above the bowl."
+    },
+    "r": {
+      "artwork": "exploratory",
+      "outline": "prototype",
+      "validated": false,
+      "references": [
+        "references/candidates/r.png"
+      ],
+      "notes": "The batch composition was accepted in the art thread. The standalone study still needs review."
+    },
+    "s": {
+      "artwork": "approved",
+      "outline": "vectorized",
+      "validated": false,
+      "references": [
+        "references/originals/tailless-wordmark.webp",
+        "references/originals/s-lower.png"
+      ],
+      "notes": "Canonical first s with a lower-left cut-in. Default glyph."
+    },
+    "t": {
+      "artwork": "approved",
+      "outline": "vectorized",
+      "validated": false,
+      "references": [
+        "references/originals/tailless-wordmark.webp",
+        "references/originals/t-logo-crop.png",
+        "references/originals/t-study.png"
+      ],
+      "notes": "Canonical t with a narrower tail-like foot. Use the separate rounder study for comparison only."
+    },
+    "u": {
+      "artwork": "exploratory",
+      "outline": "prototype",
+      "validated": false,
+      "references": [
+        "references/candidates/u.png"
+      ],
+      "notes": "Review alongside n and h."
+    },
+    "v": {
+      "artwork": "exploratory",
+      "outline": "prototype",
+      "validated": false,
+      "references": [
+        "references/candidates/v.png"
+      ],
+      "notes": "Review the blunt tops and soft vertex alongside w."
+    },
+    "w": {
+      "artwork": "exploratory",
+      "outline": "prototype",
+      "validated": false,
+      "references": [
+        "references/candidates/w.png"
+      ],
+      "notes": "Review the vertices and open inner spaces alongside v."
+    },
+    "x": {
+      "artwork": "exploratory",
+      "outline": "prototype",
+      "validated": false,
+      "references": [
+        "references/candidates/x.png"
+      ],
+      "notes": "Review the crossover and width against the other diagonal forms."
+    },
+    "y": {
+      "artwork": "exploratory",
+      "outline": "prototype",
+      "validated": false,
+      "references": [
+        "references/candidates/y.png"
+      ],
+      "notes": "Review the contrast between the broad fork and its curled tail."
+    },
+    "z": {
+      "artwork": "exploratory",
+      "outline": "prototype",
+      "validated": false,
+      "references": [
+        "references/candidates/z.png"
+      ],
+      "notes": "Review the geometric bars against the rest of the alphabet."
+    },
+    "s.upper": {
+      "artwork": "approved",
+      "outline": "vectorized",
+      "validated": false,
+      "references": [
+        "references/originals/tailless-wordmark.webp",
+        "references/originals/s-upper.png"
+      ],
+      "notes": "Canonical second s with an upper-right cut-in. Contextual alternate and manual stylistic set."
+    },
+    "c.upper": {
+      "artwork": "approved",
+      "outline": "vectorized",
+      "validated": false,
+      "references": [
+        "references/originals/c-upper.png"
+      ],
+      "notes": "Upper terminal cut-in study, exposed as a manual alternate in the development build."
+    },
+    "c.lower": {
+      "artwork": "exploratory",
+      "outline": "vectorized",
+      "validated": false,
+      "references": [
+        "references/originals/c-lower.png"
+      ],
+      "notes": "Lower terminal cut-in study, exposed as a manual alternate in the development build."
+    },
+    "s.double": {
+      "artwork": "missing",
+      "outline": null,
+      "validated": false,
+      "notes": "Both terminals with cut-ins. No approved artwork."
+    },
+    "l.narrow": {
+      "artwork": "missing",
+      "outline": null,
+      "validated": false,
+      "notes": "The canonical logo's second l is slightly narrower. Compare pairs before approving an alternate."
+    }
+  }
+}

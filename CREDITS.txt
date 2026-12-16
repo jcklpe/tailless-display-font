@@ -1,0 +1,7 @@
+Tailless Display
+
+Copyright 2026 Aslan French. Licensed under the SIL Open Font License 1.1; see OFL.txt.
+
+Credit such as “Tailless Display by Aslan French” in designs using the font is appreciated but not required.
+
+The prototype includes traced letters from Tailless project banners supplied by the project owner and added to the Tailless repositories in December 2026, plus constructed companion glyphs. The banners' original design process and any upstream sources have not yet been independently documented.

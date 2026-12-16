@@ -1,0 +1,17 @@
+[project]
+name = "tailless-display-font"
+version = "0.2.0"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+    "fontmake>=3.11,<4",
+    "fonttools[woff]>=4.60,<5",
+    "pillow>=11,<13",
+    "uharfbuzz>=0.52,<1",
+]
+
+[dependency-groups]
+artwork = [
+    "numpy>=2,<3",
+    "scipy>=1.15,<2",
+    "vtracer>=0.6,<0.7",
+]
